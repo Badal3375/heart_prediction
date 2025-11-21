@@ -1,3 +1,6 @@
+
+LIVE DEMO --https://badal-singh.streamlit.app/
+
 This project is designed to predict the likelihood of a patient having heart disease using machine learning techniques. The dataset used contains various health indicators and patient information to train and evaluate predictive models.
 
 Heart Disease Prediction System Using Machine Learning Overview This project aims to develop an intelligent system to predict the likelihood of a patient having heart disease using various clinical and demographic parameters. The model is trained on a historical dataset of heart disease patients and leverages machine learning algorithms to identify patterns and risk factors associated with heart disease. The goal is to support early diagnosis and aid healthcare professionals in timely intervention.

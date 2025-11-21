@@ -20,7 +20,7 @@ Resting Electrocardiographic Results
 
 Maximum Heart Rate Achieved
 
-Exercise Induced Angina
+Exercise-Induced Angina
 
 ST Depression Induced by Exercise Relative to Rest
 
@@ -32,7 +32,7 @@ Thalassemia
 
 Project Modules
 
-Data Preprocessing Loading and cleaning the dataset.
+Data Preprocessing: Loading and cleaning the dataset.
 Handling missing values.
 
 Encoding categorical variables.
